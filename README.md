@@ -4,7 +4,7 @@
 
 - Me chamo Jorge Wellington, tenho 23 anos.
 - Sou apaixonado por tecnologia, games e música.
-- Formado pela escola de desenvolvimento web (Full Stack) <a href='https://www.betrybe.com/?utm_term=trybe&utm_campaign=*%5BSearch%5D+Brand_BRA&utm_source=adwords&utm_medium=ppc&hsa_acc=1466424558&hsa_cam=12085736593&hsa_grp=146119280611&hsa_ad=617838452283&hsa_src=g&hsa_tgt=kwd-372340162995&hsa_kw=trybe&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gclid=Cj0KCQiAtICdBhCLARIsALUBFcE5USDFDXta9Qe6w--26TgBicSXnmb92cH77FXJKAktkAjX24iiva8aApLfEALw_wcB'>Trybe</a>.
+- Formado em Desenvolvimento Web Full Stack pela <a href='https://www.betrybe.com/?utm_term=trybe&utm_campaign=*%5BSearch%5D+Brand_BRA&utm_source=adwords&utm_medium=ppc&hsa_acc=1466424558&hsa_cam=12085736593&hsa_grp=146119280611&hsa_ad=617838452283&hsa_src=g&hsa_tgt=kwd-372340162995&hsa_kw=trybe&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gclid=Cj0KCQiAtICdBhCLARIsALUBFcE5USDFDXta9Qe6w--26TgBicSXnmb92cH77FXJKAktkAjX24iiva8aApLfEALw_wcB'>Trybe</a>.
 - Cursando Análise e Desenvolvimento de Sistemas pela Universidade da Amazônia (UNAMA).
 - Em busca de oportunidades.
 
