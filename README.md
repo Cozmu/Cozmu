@@ -47,13 +47,13 @@
           <p><b>Redux</p>
           <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" />
         </td>
-        <td align="center" width="70px">
+        <td align="center" width="150px">
           <p style="margin-bottom:10px"><b>React Router</p>
           <img width="40px" style="margin-top:10px" src="react-router-svgrepo-com .png" />
         </td>
         <td align="center" width="70px">
           <p><b>TailwindCSS</p>
-          <img width="40px" style="margin-top:10px" src="tailwindcss-mark.d52e9897.svg" />
+          <img width="40px" style="margin-top:15px" src="tailwindcss-mark.d52e9897.svg" />
         </td>
         <td align="center" width="70px">
           <p><b>TypeScript</p>
