@@ -125,7 +125,7 @@
           <p><b>Claude Code</p>
           <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" />
         </td>
-         <td align="center" width="70px">
+         <td align="center" width="150px">
           <p><b>Vitest</p>
             <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" />
           </td>
