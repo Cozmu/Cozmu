@@ -111,29 +111,29 @@
           <p><b>MongoDB</p>
           <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
         </td>
-      <!-- </tr>
+      </tr>
         <tr valign="top">
+        <td align="center" width="70px">
+          <p><b>Zustand</p>
+          <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zustand/zustand-original.svg" />
+        </td>
+        <td align="center" width="70px">
+          <p><b>n8n</p>
+          <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/n8n/n8n-original.svg" />
+        </td>
+        <td align="center" width="125px">
+          <p><b>Claude Code</p>
+          <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/claudecode/claudecode-original.svg" />
+        </td>
+         <td align="center" width="70px">
+          <p><b>Vitest</p>
+            <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" />
+          </td>
          <td align="center" width="70px">
           <p><b>Python</p>
           <img width="40px" style="color: white" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
         </td>
-        <td align="center" width="70px">
-          <p><b>Pytest</p>
-          <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" />
-        </td>
-        <td align="center" width="70px">
-          <p><b>Selenium</p>
-          <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" />
-        </td>
-        <td align="center" width="70px">
-          <p><b>Sass</p>
-          <img width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" />
-        </td>
-         <td align="center" width="70px">
-          <p><b>Django</p>
-          <img width="40px" src="django.png" />
-        </td>
-      </tr> -->
+      </tr>
     </tbody>
   </table>
 
